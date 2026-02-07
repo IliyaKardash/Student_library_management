@@ -43,7 +43,8 @@ int main() {
         cout << "2. Book Management System\n";
         cout << "3. Loan Management System\n";
         cout << "4. Quit\n";
-        cout << "Choose and option: ";
+        cout << "Choose an option: ";
+        
 
 
         int choice;
