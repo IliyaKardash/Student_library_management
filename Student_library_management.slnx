@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Student_library_management/Student_library_management.vcxproj" Id="09467b70-78ca-4679-9a59-ce058de9088e" />
+</Solution>
